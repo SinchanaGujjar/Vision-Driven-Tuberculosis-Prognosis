@@ -1,0 +1,10 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+desktop.ini
+
+# Prognosis test data and generated results
+prognosis/test_images/
+prognosis/results/
