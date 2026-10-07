@@ -5,6 +5,19 @@
 .DS_Store
 desktop.ini
 
-# Prognosis test data and generated results
+# Large TB Chest X-ray dataset
+models/TB_Chest_Radiography_Database/
+
+# Prognosis test images and generated results
 prognosis/test_images/
 prognosis/results/
+
+# Shenzhen X-ray dataset
+Shenzhen_Prognosis/CXR_png/
+
+# Prognosis datasets
+prognosis/data/
+
+# Python cache
+__pycache__/
+*.py[cod]

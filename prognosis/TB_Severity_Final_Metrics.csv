@@ -1,0 +1,10 @@
+Metric,Score,Percentage
+Training Accuracy,0.99375,99.375
+Testing Accuracy,0.93,93.0
+Balanced Accuracy,0.93,93.0
+Macro Precision,0.9302861144457782,93.02861144457782
+Macro Recall,0.93,93.0
+Macro F1-score,0.9300965096509651,93.00965096509651
+Weighted Precision,0.9302861144457782,93.02861144457782
+Weighted Recall,0.93,93.0
+Weighted F1-score,0.9300965096509651,93.00965096509651
