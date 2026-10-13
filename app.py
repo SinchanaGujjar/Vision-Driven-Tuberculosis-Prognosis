@@ -3,7 +3,6 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 import plotly.express as px
-
 from PIL import Image
 
 from prognosis.prognosis_pipeline import (
@@ -442,12 +441,6 @@ if page == "Overview":
             "VGG19",
             "VGG19 Image Model",
             "Deep convolutional architecture used in image classification.",
-        ),
-        (
-            "🫁",
-            "Pneumonia",
-            "Pneumonia Classification",
-            "Separate VGG19 model configured for pneumonia-related classification.",
         ),
     ]
 

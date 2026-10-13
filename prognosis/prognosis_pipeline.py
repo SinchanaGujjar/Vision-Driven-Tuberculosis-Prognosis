@@ -16,7 +16,6 @@ MODEL_PATHS = {
     "CNN": MODELS_DIR / "cnn_model.keras",
     "ResNet": MODELS_DIR / "resnet_model.keras",
     "VGG19": MODELS_DIR / "vgg19_model.keras",
-    "Pneumonia": MODELS_DIR / "vgg19_pneumonia_model.keras",
 }
 
 SEVERITY_MODEL_PATH = (
@@ -119,21 +118,11 @@ def run_image_model(model_name, image):
 
 
 def predict_image_models(image):
-
     results = {}
 
-    model_names = [
-        "CNN",
-        "ResNet",
-        "VGG19",
-        "Pneumonia"
-    ]
-
-    for model_name in model_names:
-
+    for model_name in ["CNN", "ResNet", "VGG19"]:
         results[model_name] = run_image_model(
-            model_name,
-            image
+            model_name, image
         )
 
     return results
